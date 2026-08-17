@@ -1,4 +1,5 @@
 
+
 # Thermodynamics of the Hubbard Model on the Bethe Lattice
 
 This code is an implementation of the paper *Thermodynamics of the Hubbard Model on the Bethe Lattice* (https://arxiv.org/abs/2503.11598). It provides a framework for evaluating finite-temperature properties of a nearest-neighbor interaction Hamiltonian defined on a Bethe lattice, supporting arbitrary coordination numbers $z$.
@@ -29,7 +30,7 @@ If you find our work useful in your research, please consider citing:
 pip install -r requirements.txt
 ```
 
-### Model defination
+### Model definition
 The model is defined in the folder `phy_model`. The local Hamiltonian and the parity of the basis need to be defined. We provide Hamiltonian definitions for the Heisenberg model as an example of the Bosonic case and the Hubbard model as an example of the Fermionic case.
 
 ### Imaginary time evolution
